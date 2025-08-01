@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InzoPay - Transform Your Digital Ideas Into Reality</title>
+    <meta name="description" content="Professional payment platform for digital products. Secure, fast, and reliable payment processing with global reach and advanced analytics.">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="InzoPay - Transform Your Digital Ideas Into Reality">
+    <meta property="og:description" content="Professional payment platform for digital products with secure processing and global reach.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon gradient-bg">
+                        <i data-lucide="credit-card"></i>
+                    </div>
+                    <span class="logo-text text-gradient">InzoPay</span>
+                </div>
+                
+                <div class="nav-menu">
+                    <button class="nav-link" onclick="scrollToSection('features')">Features</button>
+                    <button class="nav-link" onclick="scrollToSection('how-it-works')">How it Works</button>
+                    <button class="nav-link" onclick="scrollToSection('pricing')">Pricing</button>
+                    <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+                    <a href="#" class="btn btn-primary gradient-bg">Get Started</a>
+                </div>
+                
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <i data-lucide="menu" id="menu-icon"></i>
+                    <i data-lucide="x" id="close-icon" style="display: none;"></i>
+                </button>
+            </div>
+        </div>
+        
+        <div class="mobile-menu" id="mobile-menu">
+            <button class="nav-link" onclick="scrollToSection('features')">Features</button>
+            <button class="nav-link" onclick="scrollToSection('how-it-works')">How it Works</button>
+            <button class="nav-link" onclick="scrollToSection('pricing')">Pricing</button>
+            <button class="nav-link" onclick="scrollToSection('contact')">Contact</button>
+            <a href="#" class="btn btn-primary gradient-bg" style="margin-top: 1rem;">Get Started</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1>
+                        Turn your digital ideas into 
+                        <span class="text-gradient">inspiration</span> 
+                        on our platform
+                    </h1>
+                    <p>
+                        Get ready to transform your ideas into digital reality and embody your aspirations in our advanced digital world.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#" class="btn btn-primary gradient-bg">
+                            <span>Try FREE for 14 days</span>
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <button class="btn btn-outline" onclick="scrollToSection('how-it-works')">
+                            <i data-lucide="play"></i>
+                            <span>Login</span>
+                        </button>
+                    </div>
+                    <p class="hero-note">No credit card required – Get started in just a few clicks</p>
+                </div>
+                
+                <div class="dashboard-mockup">
+                    <div class="dashboard-card neumorphism">
+                        <div class="dashboard-header">
+                            <h3 class="dashboard-title">Payment Dashboard</h3>
+                            <div class="status-dot"></div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-value text-gradient">40K+</div>
+                                <div class="stat-label">Happy Users</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-value text-gradient">160K+</div>
+                                <div class="stat-label">Products Created</div>
+                            </div>
+                        </div>
+                        <div class="revenue-card">
+                            <div class="revenue-content">
+                                <i data-lucide="trending-up" style="width: 1.5rem; height: 1.5rem; color: var(--primary);"></i>
+                                <span class="revenue-text">Revenue Growth: +24%</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-card security neumorphism">
+                        <div class="security-content">
+                            <i data-lucide="shield-check" class="security-icon"></i>
+                            <div class="security-info">
+                                <h4>Secure Payment</h4>
+                                <p>SSL Encrypted</p>
+                            </div>
+                        </div>
+                        <div class="progress-bar gradient-bg"></div>
+                    </div>
+                    
+                    <div class="floating-card notification neumorphism">
+                        <div class="notification-content">
+                            <div class="notification-icon gradient-bg">
+                                <i data-lucide="check" style="width: 1.25rem; height: 1.25rem;"></i>
+                            </div>
+                            <div class="notification-info">
+                                <h4>Payment Successful</h4>
+                                <p>$2,450.00 received</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-container">
+                <div class="stat-block">
+                    <div class="stat-number text-gradient">40K+</div>
+                    <div class="stat-description">Users happy with our service</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-number text-gradient">160K+</div>
+                    <div class="stat-description">Products created by users</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-number text-gradient">99.9%</div>
+                    <div class="stat-description">Uptime guarantee</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-number text-gradient">24/7</div>
+                    <div class="stat-description">Customer support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Expand Your Reach and 
+                    <span class="text-gradient">Profits Globally</span>
+                </h2>
+                <p class="section-description">
+                    The Advantages of Offering Digital Products for Sale Online
+                </p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="globe"></i>
+                    </div>
+                    <h3 class="feature-title">Global reach</h3>
+                    <p class="feature-description">Sell worldwide without inventory or shipping constraints.</p>
+                </div>
+                
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="piggy-bank"></i>
+                    </div>
+                    <h3 class="feature-title">Low setup costs</h3>
+                    <p class="feature-description">No physical inventory means lower startup and ongoing costs.</p>
+                </div>
+                
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="repeat"></i>
+                    </div>
+                    <h3 class="feature-title">Recurring revenue</h3>
+                    <p class="feature-description">Sell memberships, subscriptions and access to generate continuous income.</p>
+                </div>
+                
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <h3 class="feature-title">Scalable sales</h3>
+                    <p class="feature-description">High margins and ability to sell unlimited quantities without incremental costs.</p>
+                </div>
+                
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="zap"></i>
+                    </div>
+                    <h3 class="feature-title">Instant delivery</h3>
+                    <p class="feature-description">Customers receive products digitally right away with no waiting.</p>
+                </div>
+                
+                <div class="feature-card neumorphism">
+                    <div class="feature-icon gradient-bg">
+                        <i data-lucide="smile"></i>
+                    </div>
+                    <h3 class="feature-title">Customer satisfaction</h3>
+                    <p class="feature-description">Convenient access anywhere meets customer demand for instant gratification.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Concentrate on what you do best.
+                    <span class="text-gradient">We'll do the rest</span>
+                </h2>
+                <p class="section-description">
+                    We are working on providing a secure and reliable platform for electronic payment processes and managing subscriptions and licenses for your digital products.
+                </p>
+            </div>
+            
+            <div class="process-grid">
+                <div class="process-step neumorphism">
+                    <div class="step-content">
+                        <div class="step-icon gradient-bg">
+                            <i data-lucide="layout"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Create conversion-optimized checkout</h3>
+                            <p>You can choose the optimal design for your payment page, whether simple or fully detailed</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step neumorphism">
+                    <div class="step-content">
+                        <div class="step-icon gradient-bg">
+                            <i data-lucide="credit-card"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Payment gateway integration</h3>
+                            <p>Our website integrates with many payment gateways to facilitate your payment process with ease</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step neumorphism">
+                    <div class="step-content">
+                        <div class="step-icon gradient-bg">
+                            <i data-lucide="truck"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Ensure secure automated delivery</h3>
+                            <p>Protect products processed by automated delivery systems with encrypted tracking and authentication.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step neumorphism">
+                    <div class="step-content">
+                        <div class="step-icon gradient-bg">
+                            <i data-lucide="shield-check"></i>
+                        </div>
+                        <div class="step-info">
+                            <h3>Secure payment platform</h3>
+                            <p>Our Secure Payment website processes transactions securely, protecting customer data.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    One service to meet 
+                    <span class="text-gradient">all needs</span>
+                </h2>
+                <p class="section-description">
+                    Enjoy a unique experience on the InzoPay platform, which supports creative people and businesses of all sizes.
+                </p>
+            </div>
+            
+            <div class="services-icons">
+                <div class="service-icon-item">
+                    <div class="service-icon-bg gradient-bg">
+                        <i data-lucide="package" style="width: 2.5rem; height: 2.5rem;"></i>
+                    </div>
+                    <h3 class="service-icon-title">Anything you sell</h3>
+                </div>
+                
+                <div class="service-icon-item">
+                    <div class="service-icon-bg gradient-bg">
+                        <i data-lucide="rocket" style="width: 2.5rem; height: 2.5rem;"></i>
+                    </div>
+                    <h3 class="service-icon-title">Fast & secure delivery</h3>
+                </div>
+                
+                <div class="service-icon-item">
+                    <div class="service-icon-bg gradient-bg">
+                        <i data-lucide="megaphone" style="width: 2.5rem; height: 2.5rem;"></i>
+                    </div>
+                    <h3 class="service-icon-title">Scale your marketing</h3>
+                </div>
+                
+                <div class="service-icon-item">
+                    <div class="service-icon-bg gradient-bg">
+                        <i data-lucide="bar-chart-3" style="width: 2.5rem; height: 2.5rem;"></i>
+                    </div>
+                    <h3 class="service-icon-title">Manage and analytics</h3>
+                </div>
+            </div>
+            
+            <div class="services-content">
+                <div class="service-details">
+                    <h3>Expand Sales Effortlessly Integrate Seamlessly!</h3>
+                    <p>
+                        Effortlessly expand your sales reach across platforms, amplify your online presence through your website, blog, or social media, and seamlessly integrate with your store or existing Stripe or PayPal setup.
+                    </p>
+                    <a href="#" class="btn btn-primary gradient-bg">
+                        <span>Start FREE Trial</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-visual neumorphism">
+                    <div class="visual-content">
+                        <i data-lucide="trending-up" class="visual-icon"></i>
+                        <h4 class="visual-title">Analytics Dashboard</h4>
+                        <p class="visual-subtitle">Comprehensive business insights</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Start Your 
+                    <span class="text-gradient">14 Day Free Trial</span>
+                </h2>
+                <p class="section-description">All the benefits you need to grow your revenue</p>
+            </div>
+            
+            <div class="pricing-card neumorphism">
+                <div class="price-display">
+                    <div class="price-value text-gradient">FREE</div>
+                    <div class="price-period">14-Day Trial</div>
+                    <div class="price-note">No credit card required – Complete Registration in under 2 minutes.</div>
+                </div>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Secure payment platform</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Digital subscriptions management</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Analysis tools</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Product sales reports</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Product performance analysis</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="feature-check"></i>
+                        <span>Strategic decisions support</span>
+                    </div>
+                </div>
+                
+                <a href="#" class="btn btn-primary gradient-bg price-cta">
+                    <span>Start Free Trial</span>
+                    <i data-lucide="arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="font-size: 1.875rem;">Trusted by leading companies</h2>
+                <p class="section-description" style="font-size: 1rem;">Join thousands of businesses already using InzoPay</p>
+            </div>
+            
+            <div class="partners-grid">
+                <div class="partner-item">
+                    <div class="partner-name">Stripe</div>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-name">PayPal</div>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-name">Shopify</div>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-name">Square</div>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-name">Razorpay</div>
+                </div>
+                <div class="partner-item">
+                    <div class="partner-name">Adyen</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Ready to get started?</h2>
+                <p>Join thousands of businesses transforming their digital payment experience</p>
+                
+                <div class="contact-buttons">
+                    <a href="#" class="btn btn-primary gradient-bg">
+                        <span>Start Free Trial</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <i data-lucide="phone"></i>
+                        <span>Contact Sales</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-company">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon gradient-bg">
+                            <i data-lucide="credit-card"></i>
+                        </div>
+                        <span class="footer-logo-text">InzoPay</span>
+                    </div>
+                    <p class="footer-description">
+                        Transform your digital ideas into reality with our secure, reliable payment platform designed for the modern digital economy.
+                    </p>
+                    <div class="social-links">
+                        <a href="https://ibrahimmustafacv.github.io/my-social-media-page/" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i data-lucide="user"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-lucide="twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i data-lucide="github"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Product</h3>
+                    <ul class="footer-links">
+                        <li><button class="footer-link" onclick="scrollToSection('features')">Features</button></li>
+                        <li><button class="footer-link" onclick="scrollToSection('pricing')">Pricing</button></li>
+                        <li><a href="#" class="footer-link">API Documentation</a></li>
+                        <li><a href="#" class="footer-link">Integration</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Help Center</a></li>
+                        <li><button class="footer-link" onclick="scrollToSection('contact')">Contact Us</button></li>
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 Ibrahim mustafa. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Security</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Chat Button -->
+    <button class="floating-btn gradient-bg">
+        <i data-lucide="message-circle"></i>
+    </button>
+
+    <!-- External JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
